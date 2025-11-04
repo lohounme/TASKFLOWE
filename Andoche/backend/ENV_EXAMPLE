@@ -1,0 +1,19 @@
+# Database
+DATABASE_URL="postgresql://user:password@localhost:5432/taskflow?schema=public"
+
+# JWT Secret
+JWT_SECRET="your-super-secret-jwt-key-change-this-in-production"
+
+# 2FA Configuration
+OTP_SECRET="your-otp-secret-key"
+
+# Email Configuration (for 2FA email codes)
+EMAIL_HOST="smtp.gmail.com"
+EMAIL_PORT=587
+EMAIL_USER="your-email@gmail.com"
+EMAIL_PASSWORD="your-app-password"
+EMAIL_FROM="noreply@taskflow.com"
+
+# Next.js
+NEXTAUTH_URL="http://localhost:3000"
+NODE_ENV="development"
